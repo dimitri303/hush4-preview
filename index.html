@@ -4,17 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#08080b">
-    <title>Hush OS 4.0 | Engine preview</title>
-    <script type="module" crossorigin src="./assets/index-DvFPMBX3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-1Dz9C7MP.css">
+    <title>Hush OS 4.0</title>
+    <script type="module" crossorigin src="./assets/index-KgSD-aAl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-oPXZpX37.css">
   </head>
   <body>
     <main>
-      <div class="controls">
-        <div class="identity">
-          <h1>Hush OS <span>4.0</span></h1>
-          <p>Apartment preview</p>
-        </div>
+      <div id="viewport" aria-label="Hush apartment" role="img"></div>
+      <button id="wm" aria-expanded="false" aria-controls="menu" title="Settings (M)">HUSH OS 4.0</button>
+      <button id="suite" aria-label="Time of day">SUITE 27<strong>22:00</strong><span>Night</span></button>
+      <div id="menu" role="dialog" aria-label="Settings" hidden>
+        <header>Settings<button id="close" aria-label="Close settings">×</button></header>
+        <div id="jumps"></div>
+        <h2>Display</h2>
         <div class="settings">
           <label>Focus <select id="focus"><option value="room">Room</option><option value="window">Window</option><option value="hifi">Hi-fi</option><option value="tv">TV</option><option value="holo">Holocube</option></select></label>
           <label>Weather <select id="weather"><option value="clear">Clear</option><option value="rain" selected>Rain</option><option value="snow">Snow</option><option value="storm">Thunderstorm</option></select></label>
@@ -23,11 +25,12 @@
           <label>Resolution <select id="quality"><option value="720">720p</option><option value="900">900p</option><option value="1080" selected>1080p</option></select></label>
           <label>Frame cap <select id="fps"><option value="20">20 fps</option><option value="30" selected>30 fps</option><option value="60">60 fps</option></select></label>
         </div>
+        <p id="status" role="status">Initialising graphics engine…</p>
+        <p>Esc returns to the room · M settings · F fullscreen</p>
       </div>
-      <div id="viewport" aria-label="Hush apartment living city preview" role="img"></div>
-      <div id="deck"></div><p role="status" id="feedback"></p><button id="reveal">Show controls</button>
-      <div class="status"><p id="status" role="status">Initialising graphics engine…</p><p id="coordinates" aria-hidden="true">Pointer: —</p></div>
-      <p class="notice">Esc returns to the room · M hides controls · F toggles fullscreen</p>
+      <div id="deck"></div><p role="status" id="feedback"></p>
+      <button id="reveal">Show controls</button>
+      <span id="coordinates" hidden></span>
     </main>
   </body>
 </html>
