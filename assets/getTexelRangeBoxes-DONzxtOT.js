@@ -1,4 +1,4 @@
-import{D as g,O as b,Q as m,V as I,X as y,Y as p}from"./index-DBUmDNIL.js";import{u as x}from"./uniformParsers-Cv6n06r2.js";const h={name:"local-uniform-bit",vertex:{header:`
+import{H as g,Q as b,V as m,X as I,Y as y,Z as p}from"./index-CGA4JVZl.js";import{u as x}from"./uniformParsers-Cv6n06r2.js";const h={name:"local-uniform-bit",vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
@@ -15,7 +15,7 @@ import{D as g,O as b,Q as m,V as I,X as y,Y as p}from"./index-DBUmDNIL.js";impor
             {
                 vPosition = vec4(roundPixels(vPosition.xy, globalUniforms.uResolution), vPosition.zw);
             }
-        `}},O={...h,vertex:{...h.vertex,header:h.vertex.header.replace("group(1)","group(2)")}},T={name:"local-uniform-bit",vertex:{header:`
+        `}},T={...h,vertex:{...h.vertex,header:h.vertex.header.replace("group(1)","group(2)")}},O={name:"local-uniform-bit",vertex:{header:`
 
             uniform mat3 uTransformMatrix;
             uniform vec4 uColor;
@@ -121,4 +121,4 @@ import{D as g,O as b,Q as m,V as I,X as y,Y as p}from"./index-DBUmDNIL.js";impor
         data[offset + 1] = v[1];
         data[offset + 2] = v[2];
         data[offset + 3] = v[3];
-    `};function B(f,t,e,a,s,i){const o=e*a;let r=Math.max(0,f),v=0;for(t=Math.min(t,o*s);r<t;){const n=i[v++],u=t-r;n.x=r%e,n.y=Math.floor(r/e)%a,n.z=Math.floor(r/o),n.width=e,n.height=1,n.depthOrArrayLayers=1,n.x>0||u<e?n.width=Math.min(e-n.x,u):n.y>0||u<o?n.height=Math.min(a-n.y,Math.floor(u/e)):(n.height=a,n.depthOrArrayLayers=Math.floor(u/o)),r+=n.width*n.height*n.depthOrArrayLayers}return v}export{d as G,k as U,h as a,S as b,C as c,T as d,A as e,E as f,B as g,O as l,D as t,R as u};
+    `};function B(f,t,e,a,s,i){const o=e*a;let r=Math.max(0,f),v=0;for(t=Math.min(t,o*s);r<t;){const n=i[v++],u=t-r;n.x=r%e,n.y=Math.floor(r/e)%a,n.z=Math.floor(r/o),n.width=e,n.height=1,n.depthOrArrayLayers=1,n.x>0||u<e?n.width=Math.min(e-n.x,u):n.y>0||u<o?n.height=Math.min(a-n.y,Math.floor(u/e)):(n.height=a,n.depthOrArrayLayers=Math.floor(u/o)),r+=n.width*n.height*n.depthOrArrayLayers}return v}export{d as G,k as U,h as a,S as b,C as c,O as d,A as e,E as f,B as g,T as l,D as t,R as u};
