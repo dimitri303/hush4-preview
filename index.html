@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#08080b">
     <title>Hush OS 4.0 | Engine preview</title>
-    <script type="module" crossorigin src="./assets/index-DXZKThBV.js"></script>
+    <script type="module" crossorigin src="./assets/index-DGgSM-h-.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BUDQYkg4.css">
   </head>
   <body>
@@ -13,9 +13,10 @@
       <div class="controls">
         <div class="identity">
           <h1>Hush OS <span>4.0</span></h1>
-          <p>Living city · weather preview</p>
+          <p>Living city · object focus preview</p>
         </div>
         <div class="settings">
+          <label>Focus <select id="focus"><option value="room">Room</option><option value="window">Window</option><option value="hifi">Hi-fi</option><option value="tv">TV</option><option value="holo">Holocube</option></select></label>
           <label>Weather <select id="weather"><option value="clear">Clear</option><option value="rain" selected>Rain</option><option value="snow">Snow</option><option value="storm">Thunderstorm</option></select></label>
           <label class="city-toggle">City motion <input type="checkbox" id="city" checked></label>
           <label>Lighting <select id="lighting"><option value="original">Original</option><option value="cinematic" selected>Cinematic</option><option value="showcase">Showcase</option></select></label>
@@ -25,7 +26,7 @@
       </div>
       <div id="viewport" aria-label="Hush apartment living city preview" role="img"></div>
       <div class="status"><p id="status" role="status">Initialising graphics engine…</p><p id="coordinates" aria-hidden="true">Pointer: —</p></div>
-      <p class="notice">Weather and city motion are live; audio, media, day/night and object interactions are not yet migrated.</p>
+      <p class="notice">Click the window, hi-fi, TV or holocube to focus. Esc returns to the room. Audio, media and day/night controls are not yet migrated.</p>
     </main>
   </body>
 </html>
