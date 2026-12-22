@@ -1,3 +1,3 @@
 # Hush OS 4.0 compiled preview
 
-Living night city, manual weather and object-focus camera preview. Source remains private; original artwork and 3.4 unchanged. Audio, media, daylight and complete object controls not yet migrated.
+A quiet apartment above a living city, lit with PixiJS. This is a work in progress, built from the private source. Hush 3.4 is separate and unchanged.
