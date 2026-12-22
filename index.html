@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#08080b">
     <title>Hush OS 4.0</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-DV8Tuxrx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DjDzR_df.css">
+    <script type="module" crossorigin src="./assets/index-BvKYCnmE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-eUkHe4xD.css">
   </head>
   <body>
     <main>
@@ -15,21 +15,29 @@
       <button id="wm" aria-expanded="false" aria-controls="menu" title="Settings (M)">HUSH OS 4.0</button>
       <div id="menu" role="dialog" aria-label="Settings" hidden>
         <header>Settings<button id="close" aria-label="Close settings">×</button></header>
+        <div id="chapters" class="choices" role="group" aria-label="Jump to"></div>
+        <h2>Go to</h2>
         <div id="jumps"></div>
-        <h2>Display</h2>
+        <h2 id="part-time">Time and weather</h2><div class="part" data-panel="time"></div>
+        <label>Weather<select id="weather"><option value="clear">Clear</option><option value="rain" selected>Rain</option><option value="snow">Snow</option><option value="storm">Thunderstorm</option></select></label>
+        <h2 id="part-room">Room</h2><div class="part" data-panel="room"></div>
+        <h2 id="part-city">City</h2><div class="part" data-panel="city"></div>
+        <label class="check"><input type="checkbox" id="city" checked>City motion</label>
+        <h2 id="part-tv">TV and music</h2><div class="part" data-panel="tv"></div>
+        <h2 id="part-sound">Sound</h2><div class="part" data-panel="sound"></div>
+        <h2 id="part-picture">Picture</h2>
         <div class="settings">
-          <label>Focus <select id="focus"><option value="room">Room</option><option value="window">Window</option><option value="hifi">Hi-fi</option><option value="tv">TV</option><option value="holo">Holocube</option></select></label>
-          <label>Weather <select id="weather"><option value="clear">Clear</option><option value="rain" selected>Rain</option><option value="snow">Snow</option><option value="storm">Thunderstorm</option></select></label>
-          <label class="city-toggle">City motion <input type="checkbox" id="city" checked></label>
-          <label class="city-toggle">Depth movement <input type="checkbox" id="depth" data-state="depth"></label>
           <label>Lighting <select id="lighting"><option value="original">Original</option><option value="cinematic" selected>Cinematic</option><option value="showcase">Showcase</option></select></label>
-          <label>Resolution <select id="quality"><option value="720">720p</option><option value="900">900p</option><option value="1080" selected>1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
+          <label>Resolution <select id="quality"><option value="auto">Auto</option><option value="720">720p</option><option value="900">900p</option><option value="1080" selected>1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
           <label>Frame cap <select id="fps"><option value="20">20 fps</option><option value="30" selected>30 fps</option><option value="60">60 fps</option></select></label>
+          <label>Focus <select id="focus"><option value="room">Room</option><option value="window">Window</option><option value="hifi">Hi-fi</option><option value="tv">TV</option><option value="holo">Holocube</option></select></label>
         </div>
+        <div class="part" data-panel="picture"></div>
+        <button id="resetAll">Reset effects and levels</button>
         <p id="status" role="status">Initialising graphics engine…</p>
         <p>Esc returns to the room · M settings · F fullscreen</p>
       </div>
-      <div id="deck"></div><p role="status" id="feedback"></p>
+      <div id="deck"></div><p role="status" id="feedback"></p><p id="whisper" aria-hidden="true"></p>
       <button id="reveal">Show controls</button>
       <span id="coordinates" hidden></span>
     </main>
