@@ -1,0 +1,11 @@
+Motion capture in the files *-moves.bin and fight-*.bin
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+
+Carnegie Mellon University's terms: the data is free to use for all purposes. It may be included
+in commercially-sold products, but the data may not be resold directly, even in converted form.
+
+What is here are pieces of the captures 02_05, 02_07, 02_08, 13_17, 16_35, 43_02, 75_16, 87_01, 88_01,
+88_06, 88_09, 90_05, 90_08, 90_18, 104_13, 124_07, 127_23, 135_04, 135_07, 140_01, 141_14, 144_05 and 144_20, joined, changed and mixed with
+Hush's own movement by scripts/guest/corridor.
